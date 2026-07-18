@@ -1,0 +1,13 @@
+{
+  "name": "containerize-a-node-js-application-for-production-with-docker",
+  "version": "1.0.0",
+  "description": "A lightweight production-ready Node.js app containerized with Docker.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node -e \"console.log('No tests defined')\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
